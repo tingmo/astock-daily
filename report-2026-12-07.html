@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A股收盘分析 2026-12-07</title>
+<meta name="description" content="2026-12-07 A股收盘数据：主要指数、市场情绪、行业与概念板块、自选股技术面与观点。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <h1>A股收盘分析</h1>
+      <span class="sub">指数 · 情绪 · 板块 · 自选股</span>
+    </div>
+    <div class="nav">
+      <a href="report-2026-12-04.html">← 前一日</a>
+      <a href="archive.html">全部日报</a>
+      <a href="report-2026-12-08.html"> →后一日</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px">
+    <span class="datechip" style="background:var(--accent-soft);color:var(--accent);border-color:#dbe3fb">2026-12-07</span>
+    <span class="flat" style="font-size:12.5px">生成于 2026-12-07 16:33</span>
+  </div>
+
+  <section>
+    <div class="card hero">
+      <div class="label">一句话结论</div>
+      <p>数据说明：本次主力资金、全市场涨跌比、换手率/PE/PB、沪深300均线及近5日节奏（仅有前一交易日）因东财接口熔断缺失，以下判断不依赖这些指标。 指数缩量普跌、结构极致分化：沪指-0.50%险守3600点，创业板-2.25%、科创50-2.40%、北证50-4.02%，两市成交15,743亿缩量22.2%，涨停51家对跌停42家显示题材退潮与个股风险释放；资金从科技成长撤向低位消费与出行链，主线是政治局会议预期下的内需防御。明日基调偏震荡磨底，消费接力能否放量是方向关键。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">主要指数</h2>
+    <div class="idx-grid"><div class="idx">
+  <div class="name">上证指数</div>
+  <div class="val">3,600.62</div>
+  <div class="chg down">-0.50%</div>
+  <div class="extra">成交 7,332 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">深证成指</div>
+  <div class="val">10,599.24</div>
+  <div class="chg down">-0.95%</div>
+  <div class="extra">成交 8,411 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">创业板指</div>
+  <div class="val">2,301.07</div>
+  <div class="chg down">-2.25%</div>
+  <div class="extra">成交 3,820 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">科创50</div>
+  <div class="val">1,328.37</div>
+  <div class="chg down">-2.40%</div>
+  <div class="extra">成交 1,021 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">沪深300</div>
+  <div class="val">3,994.11</div>
+  <div class="chg down">-0.29%</div>
+  <div class="extra">成交 4,270 亿 · 数据不足</div>
+</div>
+<div class="idx">
+  <div class="name">上证50</div>
+  <div class="val">2,822.08</div>
+  <div class="chg down">-0.02%</div>
+  <div class="extra">成交 1,190 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">中证1000</div>
+  <div class="val">5,980.25</div>
+  <div class="chg down">-1.48%</div>
+  <div class="extra">成交 2,998 亿 · 均线纠缠（震荡）</div>
+</div>
+<div class="idx">
+  <div class="name">北证50</div>
+  <div class="val">795.82</div>
+  <div class="chg down">-4.02%</div>
+  <div class="extra">成交 109 亿 · 均线纠缠（震荡）</div>
+</div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">市场温度</h2>
+    <div class="stats"><div class="stat"><div class="k">情绪读数</div><div class="v">55</div><div class="n">中性</div></div>
+<div class="stat"><div class="k">涨停 / 跌停</div><div class="v">51 / 42</div><div class="n">封板率 68.9%</div></div>
+<div class="stat"><div class="k">最高连板</div><div class="v">4 板</div><div class="n">连板高度</div></div>
+<div class="stat"><div class="k">涨跌比</div><div class="v">—</div><div class="n">涨 — / 跌 —</div></div>
+<div class="stat"><div class="k">两市成交</div><div class="v">15,743 亿</div><div class="n">较前一日 -22.2%</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">盘面图表</h2>
+    <div class="chart-grid"><div class="chart-card"><h3>主要指数近 60 个交易日走势</h3><p class="hint">前复权收盘点位，悬停查看数值</p><div id="chart-index" class="chart"></div></div><div class="chart-card"><h3>行业涨跌幅（前列 vs 末列）</h3><p class="hint">红涨绿跌，单位 %</p><div id="chart-sector" class="chart"></div></div><div class="chart-card"><h3>自选股：今日涨跌 vs 20 日涨跌</h3><p class="hint">柱为今日涨跌幅，线为 20 日涨跌幅（%）</p><div id="chart-stocks" class="chart"></div></div><div class="chart-card"><h3>近 10 个交易日：涨停 / 跌停 / 情绪</h3><p class="hint">柱为涨跌停家数，线为情绪读数</p><div id="chart-history" class="chart"></div></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">板块与主线</h2>
+    <div class="card prose" style="margin-bottom:14px">
+      <p>今日主线是政策预期下的内需防御：中共中央政治局12月7日召开会议研究2027年经济工作，提出培育和激发内需潜力、推动消费扩容提质、促进投资止跌回稳并稳住房地产市场，直接点燃低位消费——餐饮业+3.55%、住宿业+3.21%、卫生+2.85%、酒、饮料和精制茶制造业+2.67%、教育+2.34% 包揽行业涨幅前五，白酒概念+2.39%、婴童概念+1.69%、互联金融+1.75% 同步走强，出行链的水上运输业、航空运输业均+2.14%、邮政业+2.05% 跟随。 资金方向是从高位科技成长撤向低位、筹码相对干净的消费与内需方向，创业板、科创50、北证50 分别下跌2.25%、2.40%、4.02%；跌幅榜由黑色金属矿采选业-0.62%、资本市场服务-0.57%、电信、广播电视和卫星传输服务-0.46% 构成，行业层面跌幅普遍有限而个股杀跌集中（超3800只个股下跌），说明这是存量高低切换而非系统性风险。 延续性上，住宿业、酒、饮料和精制茶制造业、航空运输业、邮政业 连续两日上榜，主线已有初步共识，但成交额缩量22.2%、跌停仍有42家，增量资金不足，消费更像避险抱团而非趋势启动。 明日分歧点有二：一是消费能否从餐饮住宿扩散到权重更大的白酒/食品饮料并放量确认；二是中际旭创-6.91%、北方华创-2.71%、中芯国际-1.52% 代表的算力与半导体能否止跌，若成长继续失血，消费独木难支、指数仍将磨底。</p>
+    </div>
+    <div class="table-wrap"><table>
+<thead><tr><th>行业</th><th class="num">涨跌幅</th><th class="num">主力净流入(亿)</th><th class="num">涨/跌家数</th><th>领涨股</th></tr></thead>
+<tbody><tr><td>餐饮业</td><td class='num up'>3.55%</td><td class='num'>—</td><td class='num'>—</td><td>西安饮食 <span class='up'>10.05%</span></td></tr>
+<tr><td>住宿业</td><td class='num up'>3.21%</td><td class='num'>—</td><td class='num'>—</td><td>首旅酒店 <span class='up'>4.64%</span></td></tr>
+<tr><td>卫生</td><td class='num up'>2.85%</td><td class='num'>—</td><td class='num'>—</td><td>创新医疗 <span class='up'>10.01%</span></td></tr>
+<tr><td>酒、饮料和精制茶制造业</td><td class='num up'>2.67%</td><td class='num'>—</td><td class='num'>—</td><td>古越龙山 <span class='up'>10.06%</span></td></tr>
+<tr><td>教育</td><td class='num up'>2.34%</td><td class='num'>—</td><td class='num'>—</td><td>ST东时 <span class='up'>5.05%</span></td></tr>
+<tr><td>水上运输业</td><td class='num up'>2.14%</td><td class='num'>—</td><td class='num'>—</td><td>中远海能 <span class='up'>5.22%</span></td></tr>
+<tr><td>航空运输业</td><td class='num up'>2.14%</td><td class='num'>—</td><td class='num'>—</td><td>上海机场 <span class='up'>4.16%</span></td></tr>
+<tr><td>邮政业</td><td class='num up'>2.05%</td><td class='num'>—</td><td class='num'>—</td><td>顺丰控股 <span class='up'>2.94%</span></td></tr></tbody></table></div>
+<div class="table-wrap" style="margin-top:12px"><table>
+<thead><tr><th>行业（跌幅前 5）</th><th class="num">涨跌幅</th><th class="num">主力净流入(亿)</th><th class="num">涨/跌家数</th><th>领涨股</th></tr></thead>
+<tbody><tr><td>黑色金属矿采选业</td><td class='num down'>-0.62%</td><td class='num'>—</td><td class='num'>—</td><td>金岭矿业 <span class='up'>0.89%</span></td></tr>
+<tr><td>资本市场服务</td><td class='num down'>-0.57%</td><td class='num'>—</td><td class='num'>—</td><td>东吴证券 <span class='up'>1.60%</span></td></tr>
+<tr><td>电信、广播电视和卫星传输服务</td><td class='num down'>-0.46%</td><td class='num'>—</td><td class='num'>—</td><td>新媒股份 <span class='up'>3.04%</span></td></tr>
+<tr><td>其他制造业</td><td class='num down'>-0.43%</td><td class='num'>—</td><td class='num'>—</td><td>宝丰能源 <span class='up'>1.66%</span></td></tr>
+<tr><td>造纸和纸制品业</td><td class='num down'>-0.24%</td><td class='num'>—</td><td class='num'>—</td><td>民丰特纸 <span class='up'>10.10%</span></td></tr></tbody></table></div>
+<div class="table-wrap" style="margin-top:12px"><table>
+<thead><tr><th>概念（热度前 10）</th><th class="num">涨跌幅</th><th class="num">主力净流入(亿)</th><th class="num">涨/跌家数</th><th>领涨股</th></tr></thead>
+<tbody><tr><td>水域改革</td><td class='num up'>2.77%</td><td class='num'>—</td><td class='num'>—</td><td>创新医疗 <span class='up'>10.01%</span></td></tr>
+<tr><td>海上丝路</td><td class='num up'>2.47%</td><td class='num'>—</td><td class='num'>—</td><td>中远海特 <span class='up'>3.48%</span></td></tr>
+<tr><td>白酒概念</td><td class='num up'>2.39%</td><td class='num'>—</td><td class='num'>—</td><td>西安饮食 <span class='up'>10.05%</span></td></tr>
+<tr><td>内贸规划</td><td class='num up'>2.27%</td><td class='num'>—</td><td class='num'>—</td><td>中央商场 <span class='up'>10.04%</span></td></tr>
+<tr><td>维生素</td><td class='num up'>2.15%</td><td class='num'>—</td><td class='num'>—</td><td>金达威 <span class='up'>8.27%</span></td></tr>
+<tr><td>黄金概念</td><td class='num up'>1.99%</td><td class='num'>—</td><td class='num'>—</td><td>潮宏基 <span class='up'>6.97%</span></td></tr>
+<tr><td>生物育种</td><td class='num up'>1.76%</td><td class='num'>—</td><td class='num'>—</td><td>东方海洋 <span class='up'>8.15%</span></td></tr>
+<tr><td>互联金融</td><td class='num up'>1.75%</td><td class='num'>—</td><td class='num'>—</td><td>深圳华强 <span class='up'>10.01%</span></td></tr>
+<tr><td>外资背景</td><td class='num up'>1.75%</td><td class='num'>—</td><td class='num'>—</td><td>重庆啤酒 <span class='up'>7.35%</span></td></tr>
+<tr><td>婴童概念</td><td class='num up'>1.69%</td><td class='num'>—</td><td class='num'>—</td><td>贝因美 <span class='up'>7.75%</span></td></tr></tbody></table></div>
+  </section>
+
+  <section>
+    <h2 class="sec">自选标的</h2>
+    <div class="stock-grid"><div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">贵州茅台<span class="code">600519</span></div>
+      <div style="margin-top:6px"><span class="tag">多头排列（强势）</span> <span class="flat" style="font-size:12px">食品饮料</span></div>
+    </div>
+    <div class="price">
+      <div class="p">1,532.88</div>
+      <div class="c up">1.31%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">1,463.07</div></div><div><div class="k">MA60</div><div class="v">1,365.52</div></div><div><div class="k">RSI14</div><div class="v">67</div></div><div><div class="k">量比</div><div class="v">1.01</div></div><div><div class="k">20日涨幅</div><div class="v">6.08%</div></div><div><div class="k">60日低</div><div class="v">1,228.10</div></div></div>
+  <div class="analysis"><p>今日逆势+1.31%，收盘1532.88 即为20日新高，MA5/10/20/60 依次抬高（1498.74/1483.54/1463.07/1365.52），多头排列叠加MACD金叉，RSI 67 偏高但未极端，量比1.01 属温和放量。趋势判断：强势延续，是消费避险资金的核心承接，但短线追高性价比下降；关键价位看 MA5 1498.74 与 MA10 1483.54 的承接，MA20 1463.07 为中期分界，跌破则多头排列破坏。操作倾向：持有为主、不追高，回踩1484 附近不破可视为研究视角的低吸观察点（研究观点，非投资建议）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">宁德时代<span class="code">300750</span></div>
+      <div style="margin-top:6px"><span class="tag">空头排列（弱势）</span> <span class="flat" style="font-size:12px">电力设备/锂电</span></div>
+    </div>
+    <div class="price">
+      <div class="p">205.80</div>
+      <div class="c up">0.38%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">225.70</div></div><div><div class="k">MA60</div><div class="v">262.09</div></div><div><div class="k">RSI14</div><div class="v">27</div></div><div><div class="k">量比</div><div class="v">0.71</div></div><div><div class="k">20日涨幅</div><div class="v">-17.23%</div></div><div><div class="k">60日低</div><div class="v">200.16</div></div></div>
+  <div class="analysis"><p>今日+0.38%但仍处空头排列，MA5 211.05、MA20 225.70、MA60 262.09 全部向下压制，20日跌幅-17.23%、距60日低200.16 仅+2.82%，RSI 27 进入超卖区，量比0.71 缩量下跌、绿柱缩短，有技术性修复需求但趋势尚未反转。关键价位：下方200.16 是60日低兼心理关口，失守则打开下探空间；上方先看MA5 211.05、再看MA20 225.70 的重压。操作倾向：观察，不做左侧加仓，待放量收复MA5 并站稳再谈修复（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">中芯国际<span class="code">688981</span></div>
+      <div style="margin-top:6px"><span class="tag">短期转强、中期震荡</span> <span class="flat" style="font-size:12px">半导体制造</span></div>
+    </div>
+    <div class="price">
+      <div class="p">127.28</div>
+      <div class="c down">-1.52%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">121.42</div></div><div><div class="k">MA60</div><div class="v">114.06</div></div><div><div class="k">RSI14</div><div class="v">61</div></div><div><div class="k">量比</div><div class="v">0.65</div></div><div><div class="k">20日涨幅</div><div class="v">16.75%</div></div><div><div class="k">60日低</div><div class="v">94.80</div></div></div>
+  <div class="analysis"><p>今日-1.52% 跌破MA5 129.92 与MA10 128.47，但仍在MA20 121.42 与MA60 114.06 上方，20日涨幅仍有+16.75%，5日回撤-6.19%，量比0.65 属缩量回调，红柱缩短显示上行动能减弱。趋势判断：中期偏强、短期进入整理，缩量回踩比放量破位健康；关键价位 MA20 121.42 是中期多空分界，上方压力为20日高139.98。操作倾向：持有观察，121—122 区间不破可继续持有，有效跌破MA20 则减仓，反弹至139.98 附近注意兑现压力（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">比亚迪<span class="code">002594</span></div>
+      <div style="margin-top:6px"><span class="tag">空头排列（弱势）</span> <span class="flat" style="font-size:12px">汽车/新能源</span></div>
+    </div>
+    <div class="price">
+      <div class="p">73.63</div>
+      <div class="c up">1.98%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">77.60</div></div><div><div class="k">MA60</div><div class="v">81.70</div></div><div><div class="k">RSI14</div><div class="v">30</div></div><div><div class="k">量比</div><div class="v">0.85</div></div><div><div class="k">20日涨幅</div><div class="v">-13.27%</div></div><div><div class="k">60日低</div><div class="v">71.88</div></div></div>
+  <div class="analysis"><p>今日+1.98% 领涨自选，但仍受MA5 74.01、MA10 74.62、MA20 77.60 反压，空头排列未改，距60日低71.88 仅+2.43%，RSI 30 处低位、绿柱缩短，属超跌反抽而非趋势反转；行业面日系车在华产量降至峰值四成的消息对自主品牌份额偏正面，但难构成直接催化。关键价位：71.88 为60日低兼止损参考，上方74.62 与77.60 是两道压力。操作倾向：观察，反弹至MA10 附近不宜追，站稳77.60 才具备中期转强条件（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">招商银行<span class="code">600036</span></div>
+      <div style="margin-top:6px"><span class="tag">短期转弱、中期震荡</span> <span class="flat" style="font-size:12px">银行</span></div>
+    </div>
+    <div class="price">
+      <div class="p">42.44</div>
+      <div class="c up">0.62%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">42.87</div></div><div><div class="k">MA60</div><div class="v">42.21</div></div><div><div class="k">RSI14</div><div class="v">40</div></div><div><div class="k">量比</div><div class="v">1.07</div></div><div><div class="k">20日涨幅</div><div class="v">-1.33%</div></div><div><div class="k">60日低</div><div class="v">40.22</div></div></div>
+  <div class="analysis"><p>今日+0.62% 站上MA5 42.20，但仍低于MA10 42.57 与MA20 42.87，MA60 42.21 与现价几乎重合，属短期转弱后的横盘修复，20日仅-1.33%、量比1.07 微幅放量、绿柱缩短。关键价位：MA20 42.87 为多空分界，上方20日高44.16，下方60日低40.22 是中期防线。操作倾向：持有/低吸观察，放量站上42.87 可看向44.16，跌破40.22 则转弱减仓（研究观点）；缩量防御市中银行股有配置价值。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">美的集团<span class="code">000333</span></div>
+      <div style="margin-top:6px"><span class="tag">均线纠缠（震荡）</span> <span class="flat" style="font-size:12px">家电</span></div>
+    </div>
+    <div class="price">
+      <div class="p">94.21</div>
+      <div class="c up">0.69%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">92.12</div></div><div><div class="k">MA60</div><div class="v">87.15</div></div><div><div class="k">RSI14</div><div class="v">56</div></div><div><div class="k">量比</div><div class="v">1.07</div></div><div><div class="k">20日涨幅</div><div class="v">5.49%</div></div><div><div class="k">60日低</div><div class="v">77.81</div></div></div>
+  <div class="analysis"><p>今日+0.69%，收盘94.21 站上MA5 92.48、MA10 92.89 与MA20 92.12，距20日高95.50 仅-1.36%，20日+5.49%，RSI 56、量比1.07，是自选中形态最顺的品种之一，家电同属扩内需受益方向。趋势判断：震荡偏强、临近突破窗口；关键价位 95.50 为20日高压力，MA20 92.12 为回踩支撑，60日低77.81 为中期下沿。操作倾向：持有，放量突破95.50 可视为研究视角的加仓信号，失守92.12 则减仓（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">立讯精密<span class="code">002475</span></div>
+      <div style="margin-top:6px"><span class="tag">均线纠缠（震荡）</span> <span class="flat" style="font-size:12px">消费电子/AI硬件</span></div>
+    </div>
+    <div class="price">
+      <div class="p">46.93</div>
+      <div class="c down">-2.03%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">48.71</div></div><div><div class="k">MA60</div><div class="v">49.55</div></div><div><div class="k">RSI14</div><div class="v">48</div></div><div><div class="k">量比</div><div class="v">0.59</div></div><div><div class="k">20日涨幅</div><div class="v">-7.58%</div></div><div><div class="k">60日低</div><div class="v">43.45</div></div></div>
+  <div class="analysis"><p>今日-2.03% 跌破MA5 48.90、MA10 48.71 与MA20 48.71，5日跌幅-8.02%，但量比仅0.59，属缩量阴跌、抛压并不凶猛；RSI 48 中性、红柱缩短，MA60 49.55 反成上方压力。关键价位：60日低43.45 是中期防线，上方先看48.71 能否收复。操作倾向：观察，缩量下跌不追空，收复MA20 48.71 视为修复信号，跌破43.45 需重新评估（研究观点）；消费电子/AI硬件今日随科技成长整体调整。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">北方华创<span class="code">002371</span></div>
+      <div style="margin-top:6px"><span class="tag">均线纠缠（震荡）</span> <span class="flat" style="font-size:12px">半导体设备</span></div>
+    </div>
+    <div class="price">
+      <div class="p">534.00</div>
+      <div class="c down">-2.71%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">549.56</div></div><div><div class="k">MA60</div><div class="v">577.94</div></div><div><div class="k">RSI14</div><div class="v">44</div></div><div><div class="k">量比</div><div class="v">0.72</div></div><div><div class="k">20日涨幅</div><div class="v">-1.98%</div></div><div><div class="k">60日低</div><div class="v">468.34</div></div></div>
+  <div class="analysis"><p>今日-2.71% 跌破MA5 552.47、MA10 539.15 与MA20 549.56，MA60 577.94 高悬，5日-7.95%、20日-1.98%，量比0.72 缩量、红柱缩短，属成长调整中的跟跌。关键价位：MA20 549.56 为多空分界、需重新站上才算修复，上方20日高606.00 为重压，60日低468.34 是中期防线。操作倾向：观察/减仓规避，反弹至549 附近遇阻宜降低仓位，站稳606 前不宜追多（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">中际旭创<span class="code">300308</span></div>
+      <div style="margin-top:6px"><span class="tag">均线纠缠（震荡）</span> <span class="flat" style="font-size:12px">光模块/算力</span></div>
+    </div>
+    <div class="price">
+      <div class="p">409.60</div>
+      <div class="c down">-6.91%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">451.64</div></div><div><div class="k">MA60</div><div class="v">637.04</div></div><div><div class="k">RSI14</div><div class="v">53</div></div><div><div class="k">量比</div><div class="v">0.94</div></div><div><div class="k">20日涨幅</div><div class="v">-9.39%</div></div><div><div class="k">60日低</div><div class="v">377.96</div></div></div>
+  <div class="analysis"><p>今日-6.91% 为自选最弱，5日-23.04%，已跌破MA5 464.63、MA10 462.77 与MA20 451.64，距20日高567.89 达-27.87%，距60日低377.96 仅+8.37%；RSI 53 因前期高位钝化而失真，不能据此判断超卖。趋势判断：高位破位下杀、形态最差，光模块/算力是今日杀跌核心，量比0.94 说明仍有换手而非缩量止跌。关键价位：MA20 451.64 已转为反弹压力，377.96 是最后防线。操作倾向：减仓/规避，反弹至451 附近以减仓为主，不接下跌中继（研究观点）。</p></div>
+</div>
+<div class="stock">
+  <div class="head">
+    <div>
+      <div class="t">紫金矿业<span class="code">601899</span></div>
+      <div style="margin-top:6px"><span class="tag">均线纠缠（震荡）</span> <span class="flat" style="font-size:12px">有色/黄金</span></div>
+    </div>
+    <div class="price">
+      <div class="p">24.35</div>
+      <div class="c up">1.25%</div>
+    </div>
+  </div>
+  <div class="kv"><div><div class="k">MA20</div><div class="v">24.97</div></div><div><div class="k">MA60</div><div class="v">28.35</div></div><div><div class="k">RSI14</div><div class="v">40</div></div><div><div class="k">量比</div><div class="v">0.77</div></div><div><div class="k">20日涨幅</div><div class="v">-14.29%</div></div><div><div class="k">60日低</div><div class="v">22.56</div></div></div>
+  <div class="analysis"><p>今日+1.25% 站上MA10 24.18，但仍受MA5 24.42 与MA20 24.97 压制，20日-14.29%、RSI 40，量比0.77 缩量，MACD红柱（多头动能）初现；催化上央行11月增持黄金64万盎司、已连续第25个月增持，黄金概念+1.99%，防御属性明确。关键价位：MA20 24.97 为多空分界，上方20日高28.91，下方60日低22.56 为中期防线。操作倾向：持有/观察，放量站上24.97 可看28.91 方向，跌破22.56 则止盈止损（研究观点）。</p></div>
+</div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">盘中要闻</h2>
+    <div class="card prose"><ul><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:25</span>　Anthropic：影响Claude.AI、Claude API、Claude Code及Claude Cowork的问题已解决</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:25</span>　百达精工：控股子公司江西百达太阳能电池片项目投入后未投产</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:12</span>　外汇局：汇率折算和资产价格变化等因素综合作用 11月外汇储备规模下降</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:05</span>　聚和材料：上海半导体及电子材料产业化基地已开工建设 预计2027年下半年进入产能爬坡阶段</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:03</span>　中国科学院半导体研究所原副所长陈弘达被开除党籍</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:03</span>　中国央行连续第25个月增持黄金</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>16:03</span>　安孚科技：旗下“传应”锂锰纽扣电池已适配华为TAG定位器等产品并实现供应合作</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>15:55</span>　奥尔特曼：小团队搭配大量AI智能体 预示未来经济形态</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>15:52</span>　消息人士：预计日本央行将于12月加息25个基点 但对连续加息持谨慎态度</li><li><span class='flat' style='font-variant-numeric:tabular-nums'>15:49</span>　金管局推出7天离岸人民币流动资金投标安排</li></ul></div>
+  </section>
+
+  <section>
+    <h2 class="sec">明日关注</h2>
+    <div class="card prose">
+      <ul><li>消费主线扩散度：餐饮业、住宿业、酒、饮料和精制茶制造业、白酒概念能否继续放量；若白酒概念冲高回落、涨停家数自51家明显萎缩，则视为一日游，应降低仓位。</li><li>科技成长止跌信号：中际旭创（451.64 反弹压力 / 377.96 防线）、北方华创（549.56 / 468.34）、中芯国际（121.42 支撑）能否出现缩量长下影或收复MA5，是创业板企稳的前提。</li><li>政策与事件：政治局会议后扩内需、稳楼市细则的落地节奏与地产链午后异动的持续性；央行连续第25个月增持黄金对黄金板块的支撑；日本央行12月加息预期对全球风险偏好的扰动。</li><li>自选股触发条件：贵州茅台 1532.88 新高后回踩 1498.74/1463.07 的承接；美的集团 95.50 突破；招商银行 42.87 得失；宁德时代 200.16、比亚迪 71.88 的防线；紫金矿业 24.97 突破。</li><li>量能与情绪：两市成交额能否重回1.7万亿以上、跌停家数能否从42家收敛至20家以内；若继续缩量且跌停不收敛，维持防御姿态，不做右侧追涨。</li></ul>
+    </div>
+  </section>
+
+  <section><h2 class="sec">数据说明</h2><div class="card prose"><p class='flat'>· 东财指数字段不可用，改用新浪源: 请求失败 https://push2.eastmoney.com/api/qt/ulist.np/get: (&#39;Connection aborted.&#39;, RemoteDisconnected(&#39;Remote end closed connection without response&#39;))</p><p class='flat'>· 东财行业板块不可用，改用新浪板块: 数据源本次运行已熔断: push2.eastmoney.com</p><p class='flat'>· 东财概念板块不可用，改用新浪板块: 数据源本次运行已熔断: push2.eastmoney.com</p><p class='flat'>· 个股快照批量取数失败: 数据源本次运行已熔断: push2.eastmoney.com</p></div></section>
+
+</main>
+<footer class="wrap">
+  <p>数据来源：东方财富 / 新浪 / 腾讯公开行情接口，由本地脚本自动抓取与计算；分析部分为模型观点。</p>
+  <p>本页仅供研究参考，不构成任何投资建议。市场有风险，决策需独立判断。</p>
+</footer>
+<script id="page-data" type="application/json">{"date": "2026-12-07", "indexSeries": [{"name": "上证指数", "values": [["2026-09-08", 3940.55], ["2026-09-09", 3951.51], ["2026-09-10", 3934.4], ["2026-09-11", 3888.11], ["2026-09-14", 3885.33], ["2026-09-15", 3864.28], ["2026-09-16", 3891.6], ["2026-09-17", 3875.6], ["2026-09-18", 3911.87], ["2026-09-21", 3949.91], ["2026-09-22", 3952.13], ["2026-09-23", 3936.52], ["2026-09-24", 3888.37], ["2026-09-28", 3823.62], ["2026-09-29", 3830.45], ["2026-09-30", 3842.19], ["2026-10-08", 3811.9], ["2026-10-09", 3813.79], ["2026-10-12", 3797.24], ["2026-10-13", 3800.86], ["2026-10-14", 3767.23], ["2026-10-15", 3707.48], ["2026-10-16", 3716.28], ["2026-10-19", 3730.92], ["2026-10-20", 3735.37], ["2026-10-21", 3713.03], ["2026-10-22", 3658.03], ["2026-10-23", 3690.48], ["2026-10-26", 3697.52], ["2026-10-27", 3648.3], ["2026-10-28", 3681.47], ["2026-10-29", 3651.43], ["2026-10-30", 3599.02], ["2026-11-02", 3638.03], ["2026-11-03", 3608.1], ["2026-11-04", 3686.17], ["2026-11-05", 3689.91], ["2026-11-06", 3649.18], ["2026-11-09", 3660.79], ["2026-11-10", 3663.72], ["2026-11-11", 3680.64], ["2026-11-12", 3655.83], ["2026-11-13", 3634.35], ["2026-11-16", 3602.57], ["2026-11-17", 3584.58], ["2026-11-18", 3587.83], ["2026-11-19", 3577.62], ["2026-11-20", 3533.79], ["2026-11-23", 3538.95], ["2026-11-24", 3548.37], ["2026-11-25", 3476.47], ["2026-11-26", 3476.88], ["2026-11-27", 3606.49], ["2026-11-30", 3674.49], ["2026-12-01", 3653.22], ["2026-12-02", 3667.76], ["2026-12-03", 3664.02], ["2026-12-04", 3618.69], ["2026-12-07", 3600.62], ["2026-12-08", 3639.59]]}, {"name": "深证成指", "values": [["2026-09-08", 13703.21], ["2026-09-09", 13723.32], ["2026-09-10", 13617.67], ["2026-09-11", 13471.26], ["2026-09-14", 13384.57], ["2026-09-15", 13287.97], ["2026-09-16", 13454.74], ["2026-09-17", 13409.91], ["2026-09-18", 13640.87], ["2026-09-21", 13730.02], ["2026-09-22", 13723.74], ["2026-09-23", 13636.07], ["2026-09-24", 13316.97], ["2026-09-28", 12858.75], ["2026-09-29", 12901.95], ["2026-09-30", 12887.62], ["2026-10-08", 12620.9], ["2026-10-09", 12641.86], ["2026-10-12", 12384.87], ["2026-10-13", 12353.7], ["2026-10-14", 12110.59], ["2026-10-15", 11816.79], ["2026-10-16", 11802.46], ["2026-10-19", 11817.42], ["2026-10-20", 11801.29], ["2026-10-21", 11704.35], ["2026-10-22", 11357.32], ["2026-10-23", 11673.83], ["2026-10-26", 11534.38], ["2026-10-27", 11245.73], ["2026-10-28", 11473.18], ["2026-10-29", 11138.2], ["2026-10-30", 10833.78], ["2026-11-02", 11010.68], ["2026-11-03", 10876.99], ["2026-11-04", 11335.69], ["2026-11-05", 11471.09], ["2026-11-06", 11175.78], ["2026-11-09", 11145.49], ["2026-11-10", 11241.54], ["2026-11-11", 11389.74], ["2026-11-12", 11197.98], ["2026-11-13", 10968.79], ["2026-11-16", 10690.78], ["2026-11-17", 10638.52], ["2026-11-18", 10659.41], ["2026-11-19", 10583.2], ["2026-11-20", 10256.39], ["2026-11-23", 10454.37], ["2026-11-24", 10423.6], ["2026-11-25", 10086.36], ["2026-11-26", 10084.04], ["2026-11-27", 10814.02], ["2026-11-30", 11153.74], ["2026-12-01", 11001.46], ["2026-12-02", 11062.43], ["2026-12-03", 11035.2], ["2026-12-04", 10701.06], ["2026-12-07", 10599.24], ["2026-12-08", 10768.18]]}, {"name": "创业板指", "values": [["2026-09-08", 3359.72], ["2026-09-09", 3354.97], ["2026-09-10", 3338.42], ["2026-09-11", 3322.04], ["2026-09-14", 3285.58], ["2026-09-15", 3247.92], ["2026-09-16", 3311.47], ["2026-09-17", 3298.31], ["2026-09-18", 3372.68], ["2026-09-21", 3399.59], ["2026-09-22", 3399.93], ["2026-09-23", 3379.61], ["2026-09-24", 3288.95], ["2026-09-28", 3139.82], ["2026-09-29", 3142.56], ["2026-09-30", 3135.28], ["2026-10-08", 3036.66], ["2026-10-09", 3043.33], ["2026-10-12", 2963.82], ["2026-10-13", 2958.34], ["2026-10-14", 2866.76], ["2026-10-15", 2783.17], ["2026-10-16", 2772.38], ["2026-10-19", 2746.29], ["2026-10-20", 2739.2], ["2026-10-21", 2694.71], ["2026-10-22", 2576.9], ["2026-10-23", 2684.1], ["2026-10-26", 2638.23], ["2026-10-27", 2548.15], ["2026-10-28", 2634.76], ["2026-10-29", 2517.59], ["2026-10-30", 2413.63], ["2026-11-02", 2458.7], ["2026-11-03", 2391.65], ["2026-11-04", 2544.73], ["2026-11-05", 2566.8], ["2026-11-06", 2465.23], ["2026-11-09", 2458.56], ["2026-11-10", 2494.4], ["2026-11-11", 2572.07], ["2026-11-12", 2509.43], ["2026-11-13", 2426.08], ["2026-11-16", 2320.02], ["2026-11-17", 2292.2], ["2026-11-18", 2311.62], ["2026-11-19", 2293.34], ["2026-11-20", 2212.13], ["2026-11-23", 2280.2], ["2026-11-24", 2278.99], ["2026-11-25", 2183.58], ["2026-11-26", 2189.82], ["2026-11-27", 2443.96], ["2026-11-30", 2542.18], ["2026-12-01", 2469.09], ["2026-12-02", 2484.3], ["2026-12-03", 2464.51], ["2026-12-04", 2354.09], ["2026-12-07", 2301.07], ["2026-12-08", 2335.84]]}, {"name": "科创50", "values": [["2026-09-08", 1591.0], ["2026-09-09", 1580.06], ["2026-09-10", 1569.22], ["2026-09-11", 1553.39], ["2026-09-14", 1528.27], ["2026-09-15", 1551.96], ["2026-09-16", 1616.19], ["2026-09-17", 1606.29], ["2026-09-18", 1652.63], ["2026-09-21", 1657.48], ["2026-09-22", 1665.04], ["2026-09-23", 1660.85], ["2026-09-24", 1621.87], ["2026-09-28", 1555.98], ["2026-09-29", 1569.34], ["2026-09-30", 1530.01], ["2026-10-08", 1456.32], ["2026-10-09", 1457.27], ["2026-10-12", 1426.72], ["2026-10-13", 1427.18], ["2026-10-14", 1380.26], ["2026-10-15", 1359.52], ["2026-10-16", 1358.65], ["2026-10-19", 1329.19], ["2026-10-20", 1342.42], ["2026-10-21", 1343.28], ["2026-10-22", 1305.87], ["2026-10-23", 1345.51], ["2026-10-26", 1315.5], ["2026-10-27", 1252.28], ["2026-10-28", 1282.93], ["2026-10-29", 1228.09], ["2026-10-30", 1160.84], ["2026-11-02", 1196.94], ["2026-11-03", 1151.28], ["2026-11-04", 1265.47], ["2026-11-05", 1286.68], ["2026-11-06", 1253.2], ["2026-11-09", 1256.96], ["2026-11-10", 1265.02], ["2026-11-11", 1300.38], ["2026-11-12", 1309.84], ["2026-11-13", 1279.66], ["2026-11-16", 1213.68], ["2026-11-17", 1221.19], ["2026-11-18", 1247.99], ["2026-11-19", 1270.78], ["2026-11-20", 1231.09], ["2026-11-23", 1227.89], ["2026-11-24", 1250.09], ["2026-11-25", 1186.14], ["2026-11-26", 1169.99], ["2026-11-27", 1346.25], ["2026-11-30", 1422.0], ["2026-12-01", 1371.68], ["2026-12-02", 1397.74], ["2026-12-03", 1383.2], ["2026-12-04", 1361.08], ["2026-12-07", 1328.37], ["2026-12-08", 1366.16]]}, {"name": "沪深300", "values": [["2026-09-08", 4558.74], ["2026-09-09", 4572.6], ["2026-09-10", 4548.39], ["2026-09-11", 4510.16], ["2026-09-14", 4480.08], ["2026-09-15", 4450.04], ["2026-09-16", 4480.27], ["2026-09-17", 4460.16], ["2026-09-18", 4507.39], ["2026-09-21", 4539.57], ["2026-09-22", 4544.59], ["2026-09-23", 4517.28], ["2026-09-24", 4439.14], ["2026-09-28", 4340.76], ["2026-09-29", 4345.21], ["2026-09-30", 4357.62], ["2026-10-08", 4310.28], ["2026-10-09", 4317.25], ["2026-10-12", 4287.98], ["2026-10-13", 4275.68], ["2026-10-14", 4217.68], ["2026-10-15", 4166.01], ["2026-10-16", 4170.61], ["2026-10-19", 4174.53], ["2026-10-20", 4152.11], ["2026-10-21", 4111.93], ["2026-10-22", 4036.3], ["2026-10-23", 4105.33], ["2026-10-26", 4103.54], ["2026-10-27", 4049.55], ["2026-10-28", 4083.87], ["2026-10-29", 4041.84], ["2026-10-30", 3985.5], ["2026-11-02", 4016.92], ["2026-11-03", 4008.87], ["2026-11-04", 4101.34], ["2026-11-05", 4113.41], ["2026-11-06", 4054.28], ["2026-11-09", 4056.11], ["2026-11-10", 4059.11], ["2026-11-11", 4075.71], ["2026-11-12", 4043.93], ["2026-11-13", 4016.29], ["2026-11-16", 3979.8], ["2026-11-17", 3976.46], ["2026-11-18", 3983.77], ["2026-11-19", 3984.84], ["2026-11-20", 3954.57], ["2026-11-23", 3958.29], ["2026-11-24", 3963.82], ["2026-11-25", 3898.24], ["2026-11-26", 3900.55], ["2026-11-27", 4063.06], ["2026-11-30", 4114.32], ["2026-12-01", 4082.27], ["2026-12-02", 4076.09], ["2026-12-03", 4059.93], ["2026-12-04", 4005.79], ["2026-12-07", 3994.11], ["2026-12-08", 4013.84]]}, {"name": "上证50", "values": [["2026-09-08", 2908.8], ["2026-09-09", 2910.4], ["2026-09-10", 2904.29], ["2026-09-11", 2868.32], ["2026-09-14", 2861.05], ["2026-09-15", 2846.31], ["2026-09-16", 2865.3], ["2026-09-17", 2844.23], ["2026-09-18", 2860.77], ["2026-09-21", 2886.61], ["2026-09-22", 2899.04], ["2026-09-23", 2883.77], ["2026-09-24", 2842.74], ["2026-09-28", 2806.94], ["2026-09-29", 2810.12], ["2026-09-30", 2823.28], ["2026-10-08", 2805.12], ["2026-10-09", 2807.46], ["2026-10-12", 2819.41], ["2026-10-13", 2807.42], ["2026-10-14", 2776.92], ["2026-10-15", 2765.23], ["2026-10-16", 2768.34], ["2026-10-19", 2774.3], ["2026-10-20", 2765.77], ["2026-10-21", 2747.05], ["2026-10-22", 2724.81], ["2026-10-23", 2757.68], ["2026-10-26", 2769.05], ["2026-10-27", 2746.79], ["2026-10-28", 2753.01], ["2026-10-29", 2762.79], ["2026-10-30", 2742.11], ["2026-11-02", 2762.54], ["2026-11-03", 2768.27], ["2026-11-04", 2808.54], ["2026-11-05", 2811.16], ["2026-11-06", 2787.41], ["2026-11-09", 2789.15], ["2026-11-10", 2772.96], ["2026-11-11", 2765.54], ["2026-11-12", 2772.07], ["2026-11-13", 2775.02], ["2026-11-16", 2766.57], ["2026-11-17", 2768.36], ["2026-11-18", 2764.54], ["2026-11-19", 2773.46], ["2026-11-20", 2785.92], ["2026-11-23", 2762.1], ["2026-11-24", 2774.49], ["2026-11-25", 2751.85], ["2026-11-26", 2753.71], ["2026-11-27", 2834.68], ["2026-11-30", 2850.91], ["2026-12-01", 2841.74], ["2026-12-02", 2839.0], ["2026-12-03", 2832.44], ["2026-12-04", 2822.7], ["2026-12-07", 2822.08], ["2026-12-08", 2820.38]]}], "sectorBar": {"up": [["餐饮业", 3.5548686244204], ["住宿业", 3.2138504432609], ["卫生", 2.8540612295694], ["酒、饮料和精制茶制造业", 2.6705086497719], ["教育", 2.3412371905154], ["水上运输业", 2.1419708515307], ["航空运输业", 2.1362039154443], ["邮政业", 2.0546994307927]], "down": [["黑色金属矿采选业", -0.62174850907245], ["资本市场服务", -0.57109139569679], ["电信、广播电视和卫星传输服务", -0.45715500744206], ["其他制造业", -0.42570042570043], ["造纸和纸制品业", -0.23511787103889], ["道路运输业", -0.22452303396929]]}, "stocks": [{"name": "贵州茅台", "chg": 1.3139458030403173, "chg20": 6.082395033875665}, {"name": "宁德时代", "chg": 0.3804506877377767, "chg20": -17.229729729729726}, {"name": "中芯国际", "chg": -1.5241779497098595, "chg20": 16.7492203265456}, {"name": "比亚迪", "chg": 1.9806094182825307, "chg20": -13.27444051825678}, {"name": "招商银行", "chg": 0.616405879563775, "chg20": -1.3252731922808625}, {"name": "美的集团", "chg": 0.6947413424540416, "chg20": 5.492413638654026}, {"name": "立讯精密", "chg": -2.0250521920668008, "chg20": -7.581725088617564}, {"name": "北方华创", "chg": -2.709202543407363, "chg20": -1.9841779703015594}, {"name": "中际旭创", "chg": -6.909090909090909, "chg20": -9.386545140809233}, {"name": "紫金矿业", "chg": 1.2474012474012586, "chg20": -14.290742696233716}], "history": [{"date": "2026-12-04", "sh": -1.237230765082331, "cyb": -4.4803299322460415, "zt": 37, "dt": 57, "score": 29, "amount": 20232.6068239245}, {"date": "2026-12-07", "sh": -0.49929960822828745, "cyb": -2.2520398557743126, "zt": 51, "dt": 42, "score": 55, "amount": 15743.192312950981}], "emotionGauge": {"score": 55, "label": "中性"}}</script>
+<script src="assets/echarts.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
